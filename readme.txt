@@ -4,8 +4,8 @@ Tags: vietqr, woocommerce, payment gateway, cong thanh toan, deeplink
 Requires at least: 6.2
 Tested up to: 7.1
 Requires PHP: 7.4
-Stable tag: 4.2.0
-Version: 4.2.0
+Stable tag: 4.2.1
+Version: 4.2.1
 License: GPLv3
 License URI: https://www.gnu.org/licenses/gpl-3.0.html
 
@@ -147,8 +147,19 @@ Mã VietQR dùng đồng Việt Nam nên phương thức thanh toán chỉ hiể
 4. Đơn hàng chuyển trạng thái đã thanh toán
 5. Trang cài đặt
 6. Lấy API key trên Casso
+7. Trên máy tính: mã QR bên cạnh thông tin chuyển khoản, trang tự kiểm tra thanh toán và nút "Tôi đã chuyển khoản"
+8. Trên điện thoại: thông tin chuyển khoản kèm nút sao chép và các nút "Mở app ngân hàng". App có tag "Tự động điền" mở ra với số tài khoản, số tiền, nội dung đã điền sẵn
+9. Trên điện thoại: mã VietQR và nút "Lưu ảnh QR"
+10. Tiền về, trang thanh toán của khách tự chuyển sang "Đã nhận thanh toán"
+11. Bước chọn phương thức thanh toán: mỗi ngân hàng đã liên kết là một phương thức, kèm các ngân hàng phổ biến
+12. Trang cài đặt WooCommerce > Casso: API key, tài khoản ngân hàng, cách xác nhận đơn hàng
+13. Email đơn hàng: mã QR và thông tin chuyển khoản
 
 == Changelog ==
+
+= 2026.10.18 - version 4.2.1 =
+ * Thêm ảnh chụp màn hình giao diện thanh toán mới trên máy tính và điện thoại
+ * Dọn cảnh báo của Plugin Check
 
 = 2026.10.18 - version 4.2.0 =
  * Đổi tên plugin thành "Casso Flow – Tự động xác nhận thanh toán chuyển khoản ngân hàng"

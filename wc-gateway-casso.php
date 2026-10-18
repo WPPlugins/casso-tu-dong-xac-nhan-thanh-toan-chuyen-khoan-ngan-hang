@@ -8,7 +8,7 @@
  * Author URI: https://casso.vn/
  * Text Domain: casso-tu-dong-xac-nhan-thanh-toan-chuyen-khoan-ngan-hang
  * Domain Path: /languages
- * Version: 4.2.0
+ * Version: 4.2.1
  * Requires at least: 6.2
  * Requires PHP: 7.4
  * Requires Plugins: woocommerce
@@ -19,7 +19,7 @@
 if (!defined('ABSPATH')) {
 	exit;
 }
-define('CASSO_VERSION', '4.2.0');
+define('CASSO_VERSION', '4.2.1');
 define('CASSO_DIR', plugin_dir_path(__FILE__));
 define('CASSO_URL', plugins_url('/', __FILE__));
 
@@ -614,6 +614,6 @@ class CassoPayment
 
 	function casso_load_plugin_textdomain()
 	{
-		load_plugin_textdomain($this->domain, false, dirname(plugin_basename(__FILE__))  . '/languages');
+		load_plugin_textdomain($this->domain, false, dirname(plugin_basename(__FILE__))  . '/languages'); // phpcs:ignore PluginCheck.CodeAnalysis.DiscouragedFunctions.load_plugin_textdomainFound -- nạp bản dịch đóng gói sẵn trong languages/
 	}
 }

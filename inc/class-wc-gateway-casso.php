@@ -44,7 +44,7 @@ class WC_Gateway_Casso extends WC_Payment_Gateway
 		$this->bank_name = CassoPayment::bank_display_name($this->bank_id, $first ? $first['bin'] : '');
 
 		$this->id                 = 'casso_up_' . $this->bank_id;
-		$this->icon               = apply_filters('woocommerce_icon_' . $this->bank_id, CASSO_URL . 'assets/casso-logo.svg');
+		$this->icon               = apply_filters('woocommerce_icon_' . $this->bank_id, CASSO_URL . 'assets/casso-logo.svg'); // phpcs:ignore WordPress.NamingConventions.PrefixAllGlobals.NonPrefixedHooknameFound -- hook của WooCommerce
 		$this->has_fields         = false;
 		/* translators: %s: tên ngân hàng */
 		$this->method_title       = sprintf(__('Payment via bank %s', 'casso-tu-dong-xac-nhan-thanh-toan-chuyen-khoan-ngan-hang'), $this->bank_name);
@@ -112,7 +112,7 @@ class WC_Gateway_Casso extends WC_Payment_Gateway
 
 	public function get_description()
 	{
-		$des = apply_filters('woocommerce_gateway_description', $this->description, $this->id);
+		$des = apply_filters('woocommerce_gateway_description', $this->description, $this->id); // phpcs:ignore WordPress.NamingConventions.PrefixAllGlobals.NonPrefixedHooknameFound -- hook của WooCommerce
 		$des .= '<div class="power_by">' . esc_html__('Automatic transaction checking by Casso Robot', 'casso-tu-dong-xac-nhan-thanh-toan-chuyen-khoan-ngan-hang') . '</div>';
 		return $des . Payment_Box::featured_banks_html();
 	}
@@ -141,7 +141,7 @@ class WC_Gateway_Casso extends WC_Payment_Gateway
 		$order = wc_get_order($order_id);
 		if ($order->get_total() > 0) {
 			// Mark as on-hold (we're awaiting the payment).
-			$order->update_status(apply_filters('woocommerce_bacs_process_payment_order_status', 'on-hold', $order), __('Awaiting bank transfer', 'casso-tu-dong-xac-nhan-thanh-toan-chuyen-khoan-ngan-hang'));
+			$order->update_status(apply_filters('woocommerce_bacs_process_payment_order_status', 'on-hold', $order), __('Awaiting bank transfer', 'casso-tu-dong-xac-nhan-thanh-toan-chuyen-khoan-ngan-hang')); // phpcs:ignore WordPress.NamingConventions.PrefixAllGlobals.NonPrefixedHooknameFound -- hook của WooCommerce
 		} else {
 			$order->payment_complete();
 		}

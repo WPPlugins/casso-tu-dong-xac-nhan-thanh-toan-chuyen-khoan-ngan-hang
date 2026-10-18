@@ -54,7 +54,7 @@ final class WC_Casso_Blocks_Support extends AbstractPaymentMethodType
 			$methods[] = array(
 				'name'        => $gateway->id,
 				'title'       => $gateway->get_title(),
-				'description' => wp_strip_all_tags(apply_filters('woocommerce_gateway_description', $gateway->description, $gateway->id)),
+				'description' => wp_strip_all_tags(apply_filters('woocommerce_gateway_description', $gateway->description, $gateway->id)), // phpcs:ignore WordPress.NamingConventions.PrefixAllGlobals.NonPrefixedHooknameFound -- hook của WooCommerce
 				'supports'    => array_values(array_filter($gateway->supports, array($gateway, 'supports'))),
 			);
 		}

@@ -13,6 +13,8 @@ namespace CassoFlow\Shared;
 
 defined('ABSPATH') || exit;
 
+// phpcs:disable WordPress.NamingConventions.PrefixAllGlobals.NonPrefixedHooknameFound -- hook vietqr_* dùng chung giữa các plugin dùng giao diện này
+
 class Payment_Box
 {
 	const BANKS_URL         = 'https://api.vietqr.io/v2/banks';
