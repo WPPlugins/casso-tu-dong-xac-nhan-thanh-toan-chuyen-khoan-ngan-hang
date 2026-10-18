@@ -1,11 +1,11 @@
 === Casso Flow – Tự động xác nhận thanh toán chuyển khoản ngân hàng ===
-Contributors: diepmagik
+Contributors: diepmagik, locbt, hungndcasso
 Tags: vietqr, woocommerce, payment gateway, cong thanh toan, deeplink
 Requires at least: 6.2
 Tested up to: 7.1
 Requires PHP: 7.4
-Stable tag: 4.2.1
-Version: 4.2.1
+Stable tag: 4.2.2
+Version: 4.2.2
 License: GPLv3
 License URI: https://www.gnu.org/licenses/gpl-3.0.html
 
@@ -156,6 +156,9 @@ Mã VietQR dùng đồng Việt Nam nên phương thức thanh toán chỉ hiể
 13. Email đơn hàng: mã QR và thông tin chuyển khoản
 
 == Changelog ==
+
+= 2026.10.18 - version 4.2.2 =
+ * Cập nhật danh sách người đóng góp
 
 = 2026.10.18 - version 4.2.1 =
  * Thêm ảnh chụp màn hình giao diện thanh toán mới trên máy tính và điện thoại
