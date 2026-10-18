@@ -1,23 +1,17 @@
-li.wc_payment_method>label>img {
-    max-height: 20px;
-    max-width: 120px;
+/* Casso Flow: bước chọn phương thức thanh toán (khối thanh toán dùng CSS chung trong shared/assets/vietqr.css) */
+
+li.wc_payment_method > label > img[src*="casso-logo"] {
+	max-height: 1.9em;
+	max-width: 120px;
+	vertical-align: middle;
 }
 
 .power_by {
-    opacity: 0.68;
-}
-.list-bank {
-    max-width: 90px !important;
-}
-
-.list-bank-box{
-    background: #fff !important;
-    margin-bottom: 4px;
-    margin-right: 4px;
-    border: 1px solid #ccc;
+	margin-top: 4px;
+	font-size: 0.875em;
+	opacity: 0.68;
 }
 
-.list-bank img {
-    object-fit: contain;
-    margin: 0px !important;
+.vietqr-checkout__label-logo.casso-checkout__logo {
+	height: 1.9em;
 }

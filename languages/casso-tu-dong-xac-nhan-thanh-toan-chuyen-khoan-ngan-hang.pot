@@ -1,369 +1,500 @@
-# Copyright (C) 2021 Casso Team
+# Copyright (C) 2026 Casso Team
 # This file is distributed under the GNU General Public License v3.0.
 msgid ""
 msgstr ""
-"Project-Id-Version: Casso - Tự động xác nhận thanh toán chuyển khoản ngân hàng 2.2.2\n"
-"Report-Msgid-Bugs-To: https://wordpress.org/support/plugin/casso-tu-dong-xac-nhan-thanh-toan-chuyen-khoan-ngan-hang\n"
+"Project-Id-Version: Casso Flow – Tự động xác nhận thanh toán chuyển khoản ngân hàng 4.2.0\n"
+"Report-Msgid-Bugs-To: https://wordpress.org/support/plugin/casso-flow\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language-Team: LANGUAGE <LL@li.org>\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
-"POT-Creation-Date: 2021-07-23T07:29:16+00:00\n"
+"POT-Creation-Date: 2026-10-18T08:03:01+00:00\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
-"X-Generator: WP-CLI 2.5.0\n"
-"X-Domain: casso-wordpress-plugin\n"
+"X-Generator: WP-CLI 2.12.0\n"
+"X-Domain: casso-tu-dong-xac-nhan-thanh-toan-chuyen-khoan-ngan-hang\n"
 
 #. Plugin Name of the plugin
-msgid "Casso - Tự động xác nhận thanh toán chuyển khoản ngân hàng"
+#: wc-gateway-casso.php
+msgid "Casso Flow – Tự động xác nhận thanh toán chuyển khoản ngân hàng"
 msgstr ""
 
 #. Plugin URI of the plugin
+#: wc-gateway-casso.php
 msgid "https://casso.vn/plugin-ket-noi-ngan-hang/"
 msgstr ""
 
 #. Description of the plugin
+#: wc-gateway-casso.php
 msgid "Casso plugin developed to connect Vietnamese banks with Wordpress. Help automatically confirm the order has been paid by wire transfer in Vietnam."
 msgstr ""
 
 #. Author of the plugin
+#: wc-gateway-casso.php
 msgid "Casso Team"
 msgstr ""
 
 #. Author URI of the plugin
+#: wc-gateway-casso.php
 msgid "https://casso.vn/"
 msgstr ""
 
-#: inc/banks/class-casso-acb.php:24
-#: inc/banks/class-casso-acb.php:26
-#: inc/banks/class-casso-acb.php:31
-#: inc/banks/class-casso-agribank.php:22
-#: inc/banks/class-casso-agribank.php:24
-#: inc/banks/class-casso-agribank.php:29
-#: inc/banks/class-casso-bidv.php:23
-#: inc/banks/class-casso-bidv.php:25
-#: inc/banks/class-casso-bidv.php:30
-#: inc/banks/class-casso-mbbank.php:23
-#: inc/banks/class-casso-mbbank.php:25
-#: inc/banks/class-casso-mbbank.php:30
-#: inc/banks/class-casso-ocb.php:23
-#: inc/banks/class-casso-ocb.php:25
-#: inc/banks/class-casso-ocb.php:30
-#: inc/banks/class-casso-techcombank.php:22
-#: inc/banks/class-casso-techcombank.php:24
-#: inc/banks/class-casso-techcombank.php:29
-#: inc/banks/class-casso-timoplus.php:25
-#: inc/banks/class-casso-timoplus.php:27
-#: inc/banks/class-casso-timoplus.php:32
-#: inc/banks/class-casso-tpbank.php:23
-#: inc/banks/class-casso-tpbank.php:25
-#: inc/banks/class-casso-tpbank.php:30
-#: inc/banks/class-casso-vietcombank.php:24
-#: inc/banks/class-casso-vietcombank.php:26
-#: inc/banks/class-casso-vietcombank.php:31
-#: inc/banks/class-casso-vietinbank.php:23
-#: inc/banks/class-casso-vietinbank.php:25
-#: inc/banks/class-casso-vietinbank.php:30
-#: inc/banks/class-casso-vpbank.php:23
-#: inc/banks/class-casso-vpbank.php:25
-#: inc/banks/class-casso-vpbank.php:30
-msgid "Payment via bank %s"
+#: inc/class-casso-admin-page.php:31
+#: inc/class-casso-admin-page.php:160
+msgid "Casso Settings"
 msgstr ""
 
-#: inc/banks/class-casso-acb.php:25
-#: inc/banks/class-casso-agribank.php:23
-#: inc/banks/class-casso-bidv.php:24
-#: inc/banks/class-casso-mbbank.php:24
-#: inc/banks/class-casso-ocb.php:24
-#: inc/banks/class-casso-techcombank.php:23
-#: inc/banks/class-casso-timoplus.php:26
-#: inc/banks/class-casso-tpbank.php:24
-#: inc/banks/class-casso-vietcombank.php:25
-#: inc/banks/class-casso-vietinbank.php:24
-#: inc/banks/class-casso-vpbank.php:24
-msgid "Payment by bank transfer. The system automatically confirms the paid order after the transfer is completed."
+#: inc/class-casso-admin-page.php:48
+msgid "You do not have permission to change these settings."
 msgstr ""
 
-#: inc/banks/class-casso-acb.php:32
-#: inc/banks/class-casso-agribank.php:30
-#: inc/banks/class-casso-bidv.php:31
-#: inc/banks/class-casso-mbbank.php:31
-#: inc/banks/class-casso-ocb.php:31
-#: inc/banks/class-casso-techcombank.php:30
-#: inc/banks/class-casso-timoplus.php:33
-#: inc/banks/class-casso-tpbank.php:31
-#: inc/banks/class-casso-vietcombank.php:32
-#: inc/banks/class-casso-vietinbank.php:31
-#: inc/banks/class-casso-vpbank.php:31
-msgid "Make payment by bank transfer."
+#: inc/class-casso-admin-page.php:59
+#: inc/class-casso-admin-page.php:77
+msgid "Casso has been disconnected."
 msgstr ""
 
-#: inc/banks/class-casso-base.php:90
-msgid "Transfer"
+#: inc/class-casso-admin-page.php:68
+msgid "The Casso API key is invalid or has been revoked. Please create a new API key in Casso."
 msgstr ""
 
-#: inc/banks/class-casso-base.php:97
-msgid "Transfer money to our account<b> %s</b>. The order will be confirmed immediately after the transfer"
+#. translators: %s: lỗi từ Casso
+#: inc/class-casso-admin-page.php:71
+#, php-format
+msgid "Could not connect to Casso: %s. Please check the API key."
 msgstr ""
 
-#: inc/banks/class-casso-base.php:281
-#: inc/banks/class-casso-base.php:424
-#: inc/banks/class-casso-momo.php:91
-#: inc/banks/class-casso-momo.php:172
-msgid "Amount"
+#: inc/class-casso-admin-page.php:73
+msgid "Connected to Casso. Bank accounts and the webhook have been updated."
 msgstr ""
 
-#: inc/banks/class-casso-base.php:285
-#: inc/banks/class-casso-base.php:436
-#: inc/banks/class-casso-momo.php:95
-#: inc/banks/class-casso-momo.php:184
-msgid "Content"
-msgstr ""
-
-#: inc/banks/class-casso-base.php:307
-#: inc/banks/class-casso-base.php:620
-msgid "I have already paid"
-msgstr ""
-
-#: inc/banks/class-casso-base.php:312
-#: inc/banks/class-casso-base.php:615
-msgid "You paid"
-msgstr ""
-
-#: inc/banks/class-casso-base.php:333
-#: inc/banks/class-casso-momo.php:123
-msgid "Bank transfer QR code"
-msgstr ""
-
-#: inc/banks/class-casso-base.php:367
-msgid "SAVE IMAGE QR"
-msgstr ""
-
-#: inc/banks/class-casso-base.php:368
-msgid "Then open the banking App and scan the transfer QR"
-msgstr ""
-
-#: inc/banks/class-casso-base.php:385
-#: inc/banks/class-casso-momo.php:133
-msgid "Please transfer the correct content <b style='font-size: 20px;'>%s</b> for we can confirm the payment"
-msgstr ""
-
-#: inc/banks/class-casso-base.php:404
-#: inc/banks/class-casso-momo.php:152
-msgid "Account number"
-msgstr ""
-
-#: inc/banks/class-casso-base.php:412
-#: inc/banks/class-casso-momo.php:160
-msgid "Bank"
-msgstr ""
-
-#: inc/banks/class-casso-base.php:459
-msgid "No matching transfers were found. The system is still checking the transaction"
-msgstr ""
-
-#: inc/banks/class-casso-base.php:735
-msgid " <div class='power_by'>Automatic transaction checking by Casso Robot</div>"
-msgstr ""
-
-#: inc/banks/class-casso-momo.php:20
-msgid "Momo Wallet"
-msgstr ""
-
-#: inc/banks/class-casso-momo.php:24
-msgid "Scan code Momo"
-msgstr ""
-
-#: inc/banks/class-casso-momo.php:25
-msgid "Make payment by money transfer via momo. The system automatically confirms the order payment after the transfer is completed"
-msgstr ""
-
-#: inc/banks/class-casso-momo.php:26
-#: inc/banks/class-casso-momo.php:31
-msgid "Payment Momo"
-msgstr ""
-
-#: inc/banks/class-casso-momo.php:32
-msgid "Make payment by bank transfer via Momo."
-msgstr ""
-
-#: inc/banks/class-casso-momo.php:107
-msgid "Wallet"
-msgstr ""
-
-#: inc/banks/class-casso-momo.php:108
-msgid "Phone number"
-msgstr ""
-
-#: inc/class-casso-admin-page.php:129
-msgid "Enable/Disable"
+#: inc/class-casso-admin-page.php:79
+msgid "Settings saved"
 msgstr ""
 
 #: inc/class-casso-admin-page.php:137
-msgid "Turn on bank transfer"
+msgid "Casso: connecting with the \"Set up automatic Casso link\" button is no longer supported. Orders are still confirmed, but please enter your Casso API key to keep your bank accounts up to date."
 msgstr ""
 
-#: inc/class-casso-admin-page.php:142
-msgid "VietQR"
+#: inc/class-casso-admin-page.php:138
+msgid "Enter API key"
 msgstr ""
 
-#: inc/class-casso-admin-page.php:147
-msgid "Enable QR code display mode VietQR"
+#: inc/class-casso-admin-page.php:168
+msgid "Connect to Casso"
 msgstr ""
 
-#: inc/class-casso-admin-page.php:152
-msgid "Link Casso"
+#: inc/class-casso-admin-page.php:170
+msgid "Casso reads incoming transfers from your bank account and confirms orders automatically. Create an API key in Casso (Integrations → API key) and paste it below."
 msgstr ""
 
-#: inc/class-casso-admin-page.php:152
-msgid "Set up a link with Casso"
+#: inc/class-casso-admin-page.php:171
+msgid "How to get an API key"
 msgstr ""
 
-#: inc/class-casso-admin-page.php:154
-msgid "Set up automatic Casso link"
+#: inc/class-casso-admin-page.php:176
+msgid "API key"
 msgstr ""
 
-#: inc/class-casso-admin-page.php:154
-msgid "or"
-msgstr ""
-
-#: inc/class-casso-admin-page.php:155
-msgid "Click here to show manual configuration"
-msgstr ""
-
-#: inc/class-casso-admin-page.php:163
-msgid "Authorization code"
-msgstr ""
-
-#: inc/class-casso-admin-page.php:178
-msgid "Connection Information"
+#: inc/class-casso-admin-page.php:180
+msgid "Update accounts"
 msgstr ""
 
 #: inc/class-casso-admin-page.php:181
-#: inc/class-casso-admin-page.php:337
-msgid "No connection"
+msgid "Disconnect Casso? Orders will no longer be confirmed automatically."
 msgstr ""
 
-#: inc/class-casso-admin-page.php:182
-#: inc/class-casso-admin-page.php:338
-msgid "Show details"
+#: inc/class-casso-admin-page.php:181
+msgid "Disconnect"
 msgstr ""
 
-#: inc/class-casso-admin-page.php:184
-msgid "No banks found"
+#: inc/class-casso-admin-page.php:183
+msgid "Connect"
 msgstr ""
 
-#: inc/class-casso-admin-page.php:186
-msgid "Bussiness name"
+#. translators: 1: tên doanh nghiệp trên Casso, 2: email
+#: inc/class-casso-admin-page.php:189
+#, php-format
+msgid "Connected to %1$s (%2$s)."
 msgstr ""
 
-#: inc/class-casso-admin-page.php:187
-msgid "User"
+#: inc/class-casso-admin-page.php:192
+msgid "Not connected."
 msgstr ""
 
-#: inc/class-casso-admin-page.php:188
-msgid "List of bank accounts"
-msgstr ""
-
-#: inc/class-casso-admin-page.php:203
-msgid "Security Key"
-msgstr ""
-
+#: inc/class-casso-admin-page.php:198
 #: inc/class-casso-admin-page.php:204
-#: inc/class-casso-admin-page.php:245
-msgid "Webhook URL"
+msgid "Bank accounts"
 msgstr ""
 
-#: inc/class-casso-admin-page.php:213
-msgid "Account on/off"
+#: inc/class-casso-admin-page.php:201
+msgid "No bank account yet. Link a bank account in Casso, then click \"Update accounts\"."
 msgstr ""
 
-#: inc/class-casso-admin-page.php:229
+#: inc/class-casso-admin-page.php:216
 msgid "Updating account name"
 msgstr ""
 
-#: inc/class-casso-admin-page.php:251
+#: inc/class-casso-admin-page.php:220
+msgid "Checked accounts are offered to customers at checkout, one payment method per bank."
+msgstr ""
+
+#: inc/class-casso-admin-page.php:227
+msgid "Webhook URL"
+msgstr ""
+
+#: inc/class-casso-admin-page.php:234
+msgid "Payment confirmation"
+msgstr ""
+
+#: inc/class-casso-admin-page.php:235
+msgid "Customers see a VietQR code, buttons to open their banking app and the transfer details. The order is confirmed as soon as Casso receives the transfer."
+msgstr ""
+
+#: inc/class-casso-admin-page.php:239
+#: inc/class-wc-gateway-casso.php:74
+msgid "Enable/Disable"
+msgstr ""
+
+#: inc/class-casso-admin-page.php:243
+msgid "Turn on bank transfer"
+msgstr ""
+
+#: inc/class-casso-admin-page.php:248
 msgid "Transaction prefix"
 msgstr ""
 
-#: inc/class-casso-admin-page.php:254
+#: inc/class-casso-admin-page.php:251
 msgid "Maximum 15 characters, no spaces and no special characters. If contained, it will be deleted"
 msgstr ""
 
-#: inc/class-casso-admin-page.php:258
-#: inc/class-casso-admin-page.php:262
+#: inc/class-casso-admin-page.php:255
+#: inc/class-casso-admin-page.php:259
 msgid "Turn on Case Sensitivity"
 msgstr ""
 
-#: inc/class-casso-admin-page.php:268
+#: inc/class-casso-admin-page.php:264
 msgid "Acceptance difference"
 msgstr ""
 
-#: inc/class-casso-admin-page.php:274
+#: inc/class-casso-admin-page.php:270
 msgid "Status after full payment or balance:"
 msgstr ""
 
-#: inc/class-casso-admin-page.php:289
+#: inc/class-casso-admin-page.php:280
 msgid "Status if payment is missing:"
 msgstr ""
 
-#: inc/class-casso-admin-page.php:334
-msgid "Show less"
+#: inc/class-casso-admin-page.php:293
+msgid "Save Changes"
 msgstr ""
 
-#: inc/class-casso-admin-page.php:369
-#: inc/class-casso-admin-page.php:394
+#. translators: 1: link đánh giá, 2: link diễn đàn hỗ trợ
+#: inc/class-casso-admin-page.php:300
+#, php-format
+msgid "Wanna get support or give feedback? Please <a href=\"%1$s\">rate Casso</a> or post questions <a href=\"%2$s\">in the forum</a>!"
+msgstr ""
+
+#: inc/class-casso-admin-page.php:313
+#: inc/class-casso-admin-page.php:323
 msgid "Default"
 msgstr ""
 
-#: wc-gateway-casso.php:140
-#: wc-gateway-casso.php:145
-#: wc-gateway-casso.php:171
+#: inc/class-casso-api.php:22
+msgid "Casso API key is missing."
+msgstr ""
+
+#: inc/class-wc-gateway-casso-blocks-support.php:64
+#: inc/class-wc-gateway-casso.php:116
+msgid "Automatic transaction checking by Casso Robot"
+msgstr ""
+
+#: inc/class-wc-gateway-casso-blocks-support.php:65
+msgid "Bank transfer via Casso"
+msgstr ""
+
+#. translators: %s: tên ngân hàng
+#: inc/class-wc-gateway-casso.php:50
+#, php-format
+msgid "Payment via bank %s"
+msgstr ""
+
+#: inc/class-wc-gateway-casso.php:51
+msgid "Payment by bank transfer. The system automatically confirms the paid order after the transfer is completed."
+msgstr ""
+
+#: inc/class-wc-gateway-casso.php:76
+msgid "Enable bank transfer"
+msgstr ""
+
+#: inc/class-wc-gateway-casso.php:80
+msgid "Title"
+msgstr ""
+
+#: inc/class-wc-gateway-casso.php:82
+msgid "This controls the title which the user sees during checkout."
+msgstr ""
+
+#: inc/class-wc-gateway-casso.php:83
+#: inc/class-wc-gateway-casso.php:126
+msgid "VietQR bank transfer, confirmed instantly"
+msgstr ""
+
+#: inc/class-wc-gateway-casso.php:87
+msgid "Description"
+msgstr ""
+
+#: inc/class-wc-gateway-casso.php:89
+msgid "Payment method description that the customer will see on your checkout."
+msgstr ""
+
+#. translators: %s: tên ngân hàng
+#: inc/class-wc-gateway-casso.php:91
+#, php-format
+msgid "Transfer money to our account<b> %s</b>. The order will be confirmed immediately after the transfer"
+msgstr ""
+
+#: inc/class-wc-gateway-casso.php:95
+msgid "Instructions"
+msgstr ""
+
+#: inc/class-wc-gateway-casso.php:97
+msgid "Instructions that will be added to the thank you page and emails."
+msgstr ""
+
+#: inc/class-wc-gateway-casso.php:144
+msgid "Awaiting bank transfer"
+msgstr ""
+
+#: inc/class-wc-gateway-casso.php:251
+#: shared/templates/bank-details.php:65
+#: shared/templates/emails/bank-details.php:21
+#: shared/templates/plain/bank-details.php:25
+msgid "Bank"
+msgstr ""
+
+#: inc/class-wc-gateway-casso.php:259
+#: shared/templates/bank-details.php:67
+#: shared/templates/emails/bank-details.php:23
+#: shared/templates/plain/bank-details.php:24
+msgid "Account number"
+msgstr ""
+
+#: inc/class-wc-gateway-casso.php:263
+#: shared/templates/bank-details.php:66
+#: shared/templates/emails/bank-details.php:22
+#: shared/templates/plain/bank-details.php:23
+msgid "Account name"
+msgstr ""
+
+#: inc/class-wc-gateway-casso.php:267
+#: shared/templates/bank-details.php:68
+#: shared/templates/emails/bank-details.php:24
+#: shared/templates/plain/bank-details.php:26
+msgid "Amount"
+msgstr ""
+
+#: inc/class-wc-gateway-casso.php:272
+msgid "Content"
+msgstr ""
+
+#. translators: %d: số ngân hàng và ví điện tử còn lại
+#: shared/class-payment-box.php:190
+#, php-format
+msgid "+%d other bank & e-wallet"
+msgid_plural "+%d other banks & e-wallets"
+msgstr[0] ""
+msgstr[1] ""
+
+#: shared/templates/bank-details.php:32
+msgid "Payment received"
+msgstr ""
+
+#. translators: %s: số tiền
+#: shared/templates/bank-details.php:36
+#, php-format
+msgid "We have received your transfer of %s. Thank you!"
+msgstr ""
+
+#. translators: %s: tên trường, vd. Số tài khoản
+#: shared/templates/bank-details.php:50
+#, php-format
+msgid "Copy %s"
+msgstr ""
+
+#: shared/templates/bank-details.php:51
+msgid "Copy"
+msgstr ""
+
+#: shared/templates/bank-details.php:69
+#: shared/templates/emails/bank-details.php:25
+#: shared/templates/plain/bank-details.php:27
+msgid "Memo"
+msgstr ""
+
+#: shared/templates/bank-details.php:73
+msgid "Copied"
+msgstr ""
+
+#: shared/templates/bank-details.php:79
+msgid "Checking for your transfer…"
+msgstr ""
+
+#: shared/templates/bank-details.php:80
+msgid "Your transfer has not arrived yet. It can take a few minutes, this page keeps checking."
+msgstr ""
+
+#: shared/templates/bank-details.php:81
+msgid "Still waiting for your transfer. Reload this page to check again."
+msgstr ""
+
+#: shared/templates/bank-details.php:86
+#: shared/templates/emails/bank-details.php:31
+msgid "Pay by bank transfer"
+msgstr ""
+
+#: shared/templates/bank-details.php:88
+msgid "Amount to pay"
+msgstr ""
+
+#. translators: %s: nội dung chuyển khoản
+#: shared/templates/bank-details.php:111
+#: shared/templates/emails/bank-details.php:55
+#: shared/templates/plain/bank-details.php:21
+#, php-format
+msgid "Please transfer the correct content <b>%s</b> for we can confirm the payment"
+msgstr ""
+
+#: shared/templates/bank-details.php:118
+msgid "Waiting for your transfer. This page updates automatically once the payment is received."
+msgstr ""
+
+#: shared/templates/bank-details.php:121
+msgid "I have transferred"
+msgstr ""
+
+#: shared/templates/bank-details.php:142
+#: shared/templates/bank-details.php:184
+msgid "Auto-fill"
+msgstr ""
+
+#: shared/templates/bank-details.php:153
+msgid "Open your banking app to pay"
+msgstr ""
+
+#. translators: %d: số app ngân hàng còn lại
+#: shared/templates/bank-details.php:169
+#, php-format
+msgid "Show %d more app"
+msgid_plural "Show %d more apps"
+msgstr[0] ""
+msgstr[1] ""
+
+#: shared/templates/bank-details.php:185
+msgid "opens with the account, amount and memo filled in. Other apps: save the QR image, then scan it in the app."
+msgstr ""
+
+#: shared/templates/bank-details.php:187
+msgid "or scan the QR code"
+msgstr ""
+
+#: shared/templates/bank-details.php:193
+#: shared/templates/emails/bank-details.php:34
+msgid "VietQR QR Image"
+msgstr ""
+
+#: shared/templates/bank-details.php:194
+#: shared/templates/emails/bank-details.php:32
+msgid "Scan with any banking app or e-wallet"
+msgstr ""
+
+#: shared/templates/bank-details.php:197
+msgid "Save QR image"
+msgstr ""
+
+#: shared/templates/bank-details.php:199
+msgid "Touch and hold the QR code, then choose \"Save image\"."
+msgstr ""
+
+#: shared/templates/emails/bank-details.php:35
+msgid "Download QR Code"
+msgstr ""
+
+#: shared/templates/plain/bank-details.php:18
+msgid "Our bank details"
+msgstr ""
+
+#: shared/templates/plain/bank-details.php:29
+msgid "Bank transfer QR code"
+msgstr ""
+
+#: wc-gateway-casso.php:113
+#: wc-gateway-casso.php:174
 msgid "Paid"
 msgstr ""
 
-#: wc-gateway-casso.php:148
-#: wc-gateway-casso.php:153
-#: wc-gateway-casso.php:172
+#. translators: %s: số đơn hàng
+#: wc-gateway-casso.php:119
+#, php-format
+msgid "Paid (%s)"
+msgid_plural "Paid (%s)"
+msgstr[0] ""
+msgstr[1] ""
+
+#: wc-gateway-casso.php:122
+#: wc-gateway-casso.php:175
 msgid "Underpaid"
 msgstr ""
 
-#: wc-gateway-casso.php:263
+#. translators: %s: số đơn hàng
+#: wc-gateway-casso.php:128
+#, php-format
+msgid "Underpaid (%s)"
+msgid_plural "Underpaid (%s)"
+msgstr[0] ""
+msgstr[1] ""
+
+#: wc-gateway-casso.php:362
 msgid "Casso is not running because WooCommerce is not active. Please activate both plugins."
 msgstr ""
 
-#: wc-gateway-casso.php:320
+#: wc-gateway-casso.php:425
 msgid "Inactive"
 msgstr ""
 
-#: wc-gateway-casso.php:322
+#: wc-gateway-casso.php:427
 msgid "Active"
 msgstr ""
 
-#: wc-gateway-casso.php:323
+#: wc-gateway-casso.php:428
 msgid "Trial"
 msgstr ""
 
-#: wc-gateway-casso.php:324
+#: wc-gateway-casso.php:429
 msgid "Out of money"
 msgstr ""
 
-#: wc-gateway-casso.php:331
+#: wc-gateway-casso.php:437
 msgid "Settings"
 msgstr ""
 
-#: wc-gateway-casso.php:433
+#: wc-gateway-casso.php:438
+msgid "Docs"
+msgstr ""
+
+#: wc-gateway-casso.php:582
 msgid "Transaction is too old, not processed"
 msgstr ""
 
-#: wc-gateway-casso.php:437
-msgid "Casso announces received <b>%s</b> VND, content <B>%s</B> has been moved to <b>Account number %s</b>"
+#. translators: 1: số tiền, 2: nội dung chuyển khoản, 3: số tài khoản
+#: wc-gateway-casso.php:586
+#, php-format
+msgid "Casso announces received <b>%1$s</b> VND, content <B>%2$s</B> has been moved to <b>Account number %3$s</b>"
 msgstr ""
 
-#: wc-gateway-casso.php:443
+#: wc-gateway-casso.php:591
 msgid "The order is underpaid so it is not completed"
 msgstr ""
 
-#: wc-gateway-casso.php:460
+#: wc-gateway-casso.php:607
 msgid "Order has been overpaid"
 msgstr ""

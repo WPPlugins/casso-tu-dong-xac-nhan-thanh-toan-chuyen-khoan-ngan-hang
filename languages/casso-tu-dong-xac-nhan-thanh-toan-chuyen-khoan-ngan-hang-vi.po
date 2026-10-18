@@ -1,11 +1,7 @@
-# Copyright (C) 2021 Casso Team
-# This file is distributed under the GNU General Public License v3.0.
 msgid ""
 msgstr ""
-"Project-Id-Version: Casso - Automatically confirm bank transfer payments 2.0."
-"0\n"
-"Report-Msgid-Bugs-To: https://wordpress.org/support/plugin/casso-wordpress-"
-"plugin\n"
+"Project-Id-Version: Casso - Automatically confirm bank transfer payments 2.0.0\n"
+"Report-Msgid-Bugs-To: https://wordpress.org/support/plugin/casso-wordpress-plugin\n"
 "Last-Translator: \n"
 "Language-Team: Tiếng Việt\n"
 "MIME-Version: 1.0\n"
@@ -13,361 +9,489 @@ msgstr ""
 "Content-Transfer-Encoding: 8bit\n"
 "POT-Creation-Date: 2021-06-08T08:18:22+00:00\n"
 "PO-Revision-Date: 2021-07-23 07:29+0000\n"
-"X-Generator: Loco https://localise.biz/\n"
-"X-Domain: casso-wordpress-plugin\n"
 "Language: vi\n"
 "Plural-Forms: nplurals=1; plural=0;\n"
-"X-Loco-Version: 2.5.2; wp-5.7.2"
+"X-Domain: casso-tu-dong-xac-nhan-thanh-toan-chuyen-khoan-ngan-hang\n"
+"X-Generator: Loco https://localise.biz/\n"
+"X-Loco-Version: 2.5.2; wp-5.7.2\n"
 
-#: inc/banks/class-casso-base.php:735
-msgid ""
-" <div class='power_by'>Automatic transaction checking by Casso Robot</div>"
-msgstr ""
-"  <div class='power_by'>Tra soát giao dịch tự động bởi Casso Robot</div>"
-
-#: inc/class-casso-admin-page.php:268
+#: inc/class-casso-admin-page.php:264
 msgid "Acceptance difference"
 msgstr "Chênh lệch chấp nhận"
 
-#: inc/banks/class-casso-base.php:404 inc/banks/class-casso-momo.php:152
+#: inc/class-wc-gateway-casso.php:259
+#: shared/templates/bank-details.php:67
+#: shared/templates/emails/bank-details.php:23
+#: shared/templates/plain/bank-details.php:24
 msgid "Account number"
 msgstr "Số tài khoản"
 
-#: inc/class-casso-admin-page.php:213
-msgid "Account on/off"
-msgstr "Bật/tắt tài khoản"
-
-#: wc-gateway-casso.php:322
+#: wc-gateway-casso.php:427
 msgid "Active"
 msgstr "Đang hoạt động"
 
-#: inc/banks/class-casso-base.php:281 inc/banks/class-casso-base.php:424
-#: inc/banks/class-casso-momo.php:91 inc/banks/class-casso-momo.php:172
+#: inc/class-wc-gateway-casso.php:267
+#: shared/templates/bank-details.php:68
+#: shared/templates/emails/bank-details.php:24
+#: shared/templates/plain/bank-details.php:26
 msgid "Amount"
 msgstr "Số tiền"
 
-#: inc/class-casso-admin-page.php:163
-msgid "Authorization code"
-msgstr "Mã xác nhận"
-
-#: inc/banks/class-casso-base.php:412 inc/banks/class-casso-momo.php:160
+#: inc/class-wc-gateway-casso.php:251
+#: shared/templates/bank-details.php:65
+#: shared/templates/emails/bank-details.php:21
+#: shared/templates/plain/bank-details.php:25
 msgid "Bank"
 msgstr "Ngân hàng"
 
-#: inc/banks/class-casso-base.php:333 inc/banks/class-casso-momo.php:123
+#: shared/templates/plain/bank-details.php:29
 msgid "Bank transfer QR code"
 msgstr "Mã QR chuyển khoản ngân hàng"
 
-#: inc/class-casso-admin-page.php:186
-msgid "Bussiness name"
-msgstr "Tên doanh nghiệp"
-
-#. Plugin Name of the plugin
-msgid "Casso - Tự động xác nhận thanh toán chuyển khoản ngân hàng"
-msgstr ""
-
-#: wc-gateway-casso.php:437
-msgid ""
-"Casso announces received <b>%s</b> VND, content <B>%s</B> has been moved to "
-"<b>Account number %s</b>"
-msgstr ""
-"Casso thông báo nhận <b>%s</b> VND, nội dung <B>%s</B> chuyển vào <b>STK "
-"%s</b>"
-
-#: wc-gateway-casso.php:263
-msgid ""
-"Casso is not running because WooCommerce is not active. Please activate both "
-"plugins."
-msgstr ""
-"Casso không chạy vì WooCommerce không hoạt động. Vui lòng kích hoạt cả hai "
-"plugin."
+#: wc-gateway-casso.php:362
+msgid "Casso is not running because WooCommerce is not active. Please activate both plugins."
+msgstr "Casso không chạy vì WooCommerce không hoạt động. Vui lòng kích hoạt cả hai plugin."
 
 #. Description of the plugin
-msgid ""
-"Casso plugin developed to connect Vietnamese banks with Wordpress. Help "
-"automatically confirm the order has been paid by wire transfer in Vietnam."
-msgstr ""
-"Plugin Casso phát triển để kết nối các ngân hàng Việt Nam vào Wordpress. "
-"Giúp tự động xác nhận các đơn hàng được thanh toán bằng hình thức chuyển "
-"khoản ngân hàng Việt Nam."
+#: wc-gateway-casso.php
+msgid "Casso plugin developed to connect Vietnamese banks with Wordpress. Help automatically confirm the order has been paid by wire transfer in Vietnam."
+msgstr "Plugin Casso phát triển để kết nối các ngân hàng Việt Nam vào Wordpress. Giúp tự động xác nhận các đơn hàng được thanh toán bằng hình thức chuyển khoản ngân hàng Việt Nam."
 
 #. Author of the plugin
+#: wc-gateway-casso.php
 msgid "Casso Team"
 msgstr "Casso Team"
 
-#: inc/class-casso-admin-page.php:155
-msgid "Click here to show manual configuration"
-msgstr "Click vào đây hiển thị cấu hình thủ công"
-
-#: inc/class-casso-admin-page.php:178
-msgid "Connection Information"
-msgstr "Thông tin kết nối"
-
-#: inc/banks/class-casso-base.php:285 inc/banks/class-casso-base.php:436
-#: inc/banks/class-casso-momo.php:95 inc/banks/class-casso-momo.php:184
+#: inc/class-wc-gateway-casso.php:272
 msgid "Content"
 msgstr "Nội dung"
 
-#: inc/class-casso-admin-page.php:369 inc/class-casso-admin-page.php:394
+#: inc/class-casso-admin-page.php:313
+#: inc/class-casso-admin-page.php:323
 msgid "Default"
 msgstr "Mặc định"
 
-#: inc/class-casso-admin-page.php:147
-msgid "Enable QR code display mode VietQR"
-msgstr "Bật chế độ hiển thị mã VietQR"
-
-#: inc/class-casso-admin-page.php:129
+#: inc/class-casso-admin-page.php:239
+#: inc/class-wc-gateway-casso.php:74
 msgid "Enable/Disable"
 msgstr "Mở/Đóng"
 
 #. Author URI of the plugin
+#: wc-gateway-casso.php
 msgid "https://casso.vn/"
 msgstr "https://casso.vn/"
 
 #. Plugin URI of the plugin
+#: wc-gateway-casso.php
 msgid "https://casso.vn/plugin-ket-noi-ngan-hang/"
 msgstr "https://casso.vn/plugin-ket-noi-ngan-hang/"
 
-#: inc/banks/class-casso-base.php:307 inc/banks/class-casso-base.php:620
-msgid "I have already paid"
-msgstr "Tôi đã thanh toán"
-
-#: wc-gateway-casso.php:320
+#: wc-gateway-casso.php:425
 msgid "Inactive"
 msgstr "Ngưng hoạt động"
 
-#: inc/class-casso-admin-page.php:152
-msgid "Link Casso"
-msgstr "Liên kết Casso"
+#: inc/class-casso-admin-page.php:251
+msgid "Maximum 15 characters, no spaces and no special characters. If contained, it will be deleted"
+msgstr "Tối đa 15 kí tự, không chứa khoảng trắng và kí tự đặc biệt. Nếu chứa sẽ bị xóa"
 
-#: inc/class-casso-admin-page.php:188
-msgid "List of bank accounts"
-msgstr "Danh sách tài khoản ngân hàng"
-
-#: inc/banks/class-casso-momo.php:32
-msgid "Make payment by bank transfer via Momo."
-msgstr "Thanh toán bằng chuyển khoản qua Momo."
-
-#: inc/banks/class-casso-acb.php:32 inc/banks/class-casso-agribank.php:30
-#: inc/banks/class-casso-bidv.php:31 inc/banks/class-casso-mbbank.php:31
-#: inc/banks/class-casso-ocb.php:31 inc/banks/class-casso-techcombank.php:30
-#: inc/banks/class-casso-timoplus.php:33 inc/banks/class-casso-tpbank.php:31
-#: inc/banks/class-casso-vietcombank.php:32
-#: inc/banks/class-casso-vietinbank.php:31 inc/banks/class-casso-vpbank.php:31
-msgid "Make payment by bank transfer."
-msgstr "Thực hiện thanh toán bằng hình thức chuyển khoản qua ngân hàng. "
-
-#: inc/banks/class-casso-momo.php:25
-msgid ""
-"Make payment by money transfer via momo. The system automatically confirms "
-"the order payment after the transfer is completed"
-msgstr ""
-"Thực hiện thanh toán bằng hình thức chuyển khoản qua ngân hàng. Hệ thống tự "
-"động xác nhận thanh toán đơn hàng sau khi chuyển khoản hoàn tất"
-
-#: inc/class-casso-admin-page.php:254
-msgid ""
-"Maximum 15 characters, no spaces and no special characters. If contained, it "
-"will be deleted"
-msgstr ""
-"Tối đa 15 kí tự, không chứa khoảng trắng và kí tự đặc biệt. Nếu chứa sẽ bị "
-"xóa"
-
-#: inc/banks/class-casso-momo.php:20
-msgid "Momo Wallet"
-msgstr "Ví Momo"
-
-#: inc/class-casso-admin-page.php:184
-msgid "No banks found"
-msgstr "Không tìm thấy tài khoản ngân hàng"
-
-#: inc/class-casso-admin-page.php:181 inc/class-casso-admin-page.php:337
-msgid "No connection"
-msgstr "Chưa kết nối"
-
-#: inc/banks/class-casso-base.php:459
-msgid ""
-"No matching transfers were found. The system is still checking the "
-"transaction"
-msgstr ""
-"Không tìm thấy giao dịch nào phù hợp. Hệ thống vẫn đang kiểm tra. Có thể tốn "
-"1 khoảng thời gian "
-
-#: inc/class-casso-admin-page.php:154
-msgid "or"
-msgstr "hoặc"
-
-#: wc-gateway-casso.php:460
+#: wc-gateway-casso.php:607
 msgid "Order has been overpaid"
 msgstr "Đơn hàng đã thanh toán dư"
 
-#: wc-gateway-casso.php:324
+#: wc-gateway-casso.php:429
 msgid "Out of money"
 msgstr "Hết tiền"
 
-#: wc-gateway-casso.php:140 wc-gateway-casso.php:145 wc-gateway-casso.php:171
+#: wc-gateway-casso.php:113
+#: wc-gateway-casso.php:174
 msgid "Paid"
 msgstr "Đã thanh toán"
 
-#: inc/banks/class-casso-acb.php:25 inc/banks/class-casso-agribank.php:23
-#: inc/banks/class-casso-bidv.php:24 inc/banks/class-casso-mbbank.php:24
-#: inc/banks/class-casso-ocb.php:24 inc/banks/class-casso-techcombank.php:23
-#: inc/banks/class-casso-timoplus.php:26 inc/banks/class-casso-tpbank.php:24
-#: inc/banks/class-casso-vietcombank.php:25
-#: inc/banks/class-casso-vietinbank.php:24 inc/banks/class-casso-vpbank.php:24
-msgid ""
-"Payment by bank transfer. The system automatically confirms the paid order "
-"after the transfer is completed."
-msgstr ""
-"Thực hiện thanh toán bằng hình thức chuyển khoản qua ngân hàng. Hệ thống tự "
-"động xác nhận thanh toán đơn hàng sau khi chuyển khoản hoàn tất"
+#: inc/class-wc-gateway-casso.php:51
+msgid "Payment by bank transfer. The system automatically confirms the paid order after the transfer is completed."
+msgstr "Thực hiện thanh toán bằng hình thức chuyển khoản qua ngân hàng. Hệ thống tự động xác nhận thanh toán đơn hàng sau khi chuyển khoản hoàn tất"
 
-#: inc/banks/class-casso-momo.php:26 inc/banks/class-casso-momo.php:31
-msgid "Payment Momo"
-msgstr "Thanh toán Momo"
-
-#: inc/banks/class-casso-acb.php:24 inc/banks/class-casso-acb.php:26
-#: inc/banks/class-casso-acb.php:31 inc/banks/class-casso-agribank.php:22
-#: inc/banks/class-casso-agribank.php:24 inc/banks/class-casso-agribank.php:29
-#: inc/banks/class-casso-bidv.php:23 inc/banks/class-casso-bidv.php:25
-#: inc/banks/class-casso-bidv.php:30 inc/banks/class-casso-mbbank.php:23
-#: inc/banks/class-casso-mbbank.php:25 inc/banks/class-casso-mbbank.php:30
-#: inc/banks/class-casso-ocb.php:23 inc/banks/class-casso-ocb.php:25
-#: inc/banks/class-casso-ocb.php:30 inc/banks/class-casso-techcombank.php:22
-#: inc/banks/class-casso-techcombank.php:24
-#: inc/banks/class-casso-techcombank.php:29
-#: inc/banks/class-casso-timoplus.php:25 inc/banks/class-casso-timoplus.php:27
-#: inc/banks/class-casso-timoplus.php:32 inc/banks/class-casso-tpbank.php:23
-#: inc/banks/class-casso-tpbank.php:25 inc/banks/class-casso-tpbank.php:30
-#: inc/banks/class-casso-vietcombank.php:24
-#: inc/banks/class-casso-vietcombank.php:26
-#: inc/banks/class-casso-vietcombank.php:31
-#: inc/banks/class-casso-vietinbank.php:23
-#: inc/banks/class-casso-vietinbank.php:25
-#: inc/banks/class-casso-vietinbank.php:30 inc/banks/class-casso-vpbank.php:23
-#: inc/banks/class-casso-vpbank.php:25 inc/banks/class-casso-vpbank.php:30
+#. translators: %s: tên ngân hàng
+#: inc/class-wc-gateway-casso.php:50
+#, php-format
 msgid "Payment via bank %s"
 msgstr "Thanh toán ngân hàng %s"
 
-#: inc/banks/class-casso-momo.php:108
-msgid "Phone number"
-msgstr "Số điện thoại"
-
-#: inc/banks/class-casso-base.php:385 inc/banks/class-casso-momo.php:133
-msgid ""
-"Please transfer the correct content <b style='font-size: 20px;'>%s</b> for "
-"we can confirm the payment"
-msgstr ""
-"Vui lòng chuyển đúng nội dung <b style = 'font-size: 20px;'>% s </b> để "
-"chúng tôi xác nhận thanh toán"
-
-#: inc/banks/class-casso-base.php:367
-msgid "SAVE IMAGE QR"
-msgstr "LƯU ẢNH QR"
-
-#: inc/banks/class-casso-momo.php:24
-msgid "Scan code Momo"
-msgstr "Quét mã Momo"
-
-#: inc/class-casso-admin-page.php:203
-msgid "Security Key"
-msgstr "Key bảo mật"
-
-#: inc/class-casso-admin-page.php:152
-msgid "Set up a link with Casso"
-msgstr "Thiết lập liên kết với Casso"
-
-#: inc/class-casso-admin-page.php:154
-msgid "Set up automatic Casso link"
-msgstr "Thiết lập liên kết với Casso"
-
-#: wc-gateway-casso.php:331
+#: wc-gateway-casso.php:437
 msgid "Settings"
 msgstr "Thiết lập"
 
-#: inc/class-casso-admin-page.php:182 inc/class-casso-admin-page.php:338
-msgid "Show details"
-msgstr "Hiển thị chi tiết"
-
-#: inc/class-casso-admin-page.php:334
-msgid "Show less"
-msgstr "Thu gọn"
-
-#: inc/class-casso-admin-page.php:274
+#: inc/class-casso-admin-page.php:270
 msgid "Status after full payment or balance:"
 msgstr "Trạng thái sau khi thanh toán đủ hoặc dư:"
 
-#: inc/class-casso-admin-page.php:289
+#: inc/class-casso-admin-page.php:280
 msgid "Status if payment is missing:"
 msgstr "Trạng thái nếu thanh toán bị thiếu:"
 
-#: wc-gateway-casso.php:443
+#: wc-gateway-casso.php:591
 msgid "The order is underpaid so it is not completed"
 msgstr "Đơn hàng bị thanh toán thiếu nên chưa hoàn tất"
 
-#: inc/banks/class-casso-base.php:368
-msgid "Then open the banking App and scan the transfer QR"
-msgstr " Sau đó mở App ngân hàng quét QR chuyển khoản"
-
-#: wc-gateway-casso.php:433
+#: wc-gateway-casso.php:582
 msgid "Transaction is too old, not processed"
 msgstr "Giao dịch quá cũ, không xử lý"
 
-#: inc/class-casso-admin-page.php:251
+#: inc/class-casso-admin-page.php:248
 msgid "Transaction prefix"
 msgstr "Tiền tố giao dịch"
 
-#: inc/banks/class-casso-base.php:90
-msgid "Transfer"
-msgstr "Chuyển khoản"
+#. translators: %s: tên ngân hàng
+#: inc/class-wc-gateway-casso.php:91
+#, php-format
+msgid "Transfer money to our account<b> %s</b>. The order will be confirmed immediately after the transfer"
+msgstr "Chuyển khoản vào tài khoản <b>%s</b> của chúng tôi. Đơn hàng sẽ được xác nhận ngay sau khi chuyển khoản"
 
-#: inc/banks/class-casso-base.php:97
-msgid ""
-"Transfer money to our account<b> %s</b>. The order will be confirmed "
-"immediately after the transfer"
-msgstr ""
-"Chuyển khoản vào tài khoản <b>%s</b> của chúng tôi. Đơn hàng sẽ được xác "
-"nhận ngay sau khi chuyển khoản"
-
-#: wc-gateway-casso.php:323
+#: wc-gateway-casso.php:428
 msgid "Trial"
 msgstr "Dùng thử"
 
-#: inc/class-casso-admin-page.php:137
+#: inc/class-casso-admin-page.php:243
 msgid "Turn on bank transfer"
 msgstr "Bật chuyển khoản ngân hàng"
 
-#: inc/class-casso-admin-page.php:258 inc/class-casso-admin-page.php:262
+#: inc/class-casso-admin-page.php:255
+#: inc/class-casso-admin-page.php:259
 msgid "Turn on Case Sensitivity"
 msgstr "Bật Phân biệt chữ hoa / chữ thường"
 
-#: wc-gateway-casso.php:148 wc-gateway-casso.php:153 wc-gateway-casso.php:172
+#: wc-gateway-casso.php:122
+#: wc-gateway-casso.php:175
 msgid "Underpaid"
 msgstr "Thanh toán thiếu"
 
-#: inc/class-casso-admin-page.php:229
+#: inc/class-casso-admin-page.php:216
 msgid "Updating account name"
 msgstr "Đang cập nhật tên tài khoản"
 
-#: inc/class-casso-admin-page.php:187
-msgid "User"
-msgstr "Người dùng"
-
-#: inc/class-casso-admin-page.php:142
-msgid "VietQR"
-msgstr ""
-
-#: inc/banks/class-casso-momo.php:107
-msgid "Wallet"
-msgstr "Ví điện tử"
-
-#: inc/class-casso-admin-page.php:204 inc/class-casso-admin-page.php:245
+#: inc/class-casso-admin-page.php:227
 msgid "Webhook URL"
 msgstr "Webhook URL"
 
-#: inc/banks/class-casso-base.php:312 inc/banks/class-casso-base.php:615
-msgid "You paid"
-msgstr "Bạn đã thanh toán thành công"
-
+#: inc/class-wc-gateway-casso.php:83
+#: inc/class-wc-gateway-casso.php:126
 msgid "VietQR bank transfer, confirmed instantly"
 msgstr "Chuyển khoản VietQR vào ngân hàng, xác nhận tức thời"
+
+#: inc/class-casso-admin-page.php:31
+#: inc/class-casso-admin-page.php:160
+msgid "Casso Settings"
+msgstr "Cài đặt Casso"
+
+#: inc/class-casso-admin-page.php:48
+msgid "You do not have permission to change these settings."
+msgstr "Bạn không có quyền thay đổi cài đặt này."
+
+#: inc/class-casso-admin-page.php:59
+#: inc/class-casso-admin-page.php:77
+msgid "Casso has been disconnected."
+msgstr "Đã huỷ liên kết Casso."
+
+#. translators: %s: lỗi từ Casso
+#: inc/class-casso-admin-page.php:71
+#, php-format
+msgid "Could not connect to Casso: %s. Please check the API key."
+msgstr "Không kết nối được Casso: %s. Vui lòng kiểm tra lại API key."
+
+#: inc/class-casso-admin-page.php:73
+msgid "Connected to Casso. Bank accounts and the webhook have been updated."
+msgstr "Đã liên kết Casso. Danh sách tài khoản ngân hàng và webhook đã được cập nhật."
+
+#: inc/class-casso-admin-page.php:79
+msgid "Settings saved"
+msgstr "Đã lưu cài đặt"
+
+#: inc/class-casso-admin-page.php:137
+msgid "Casso: connecting with the \"Set up automatic Casso link\" button is no longer supported. Orders are still confirmed, but please enter your Casso API key to keep your bank accounts up to date."
+msgstr "Casso: liên kết bằng nút \"Thiết lập liên kết Casso tự động\" không còn được hỗ trợ. Đơn hàng vẫn được xác nhận, nhưng hãy nhập API key của Casso để cập nhật danh sách tài khoản ngân hàng."
+
+#: inc/class-casso-admin-page.php:138
+msgid "Enter API key"
+msgstr "Nhập API key"
+
+#: inc/class-casso-admin-page.php:168
+msgid "Connect to Casso"
+msgstr "Liên kết Casso"
+
+#: inc/class-casso-admin-page.php:170
+msgid "Casso reads incoming transfers from your bank account and confirms orders automatically. Create an API key in Casso (Integrations → API key) and paste it below."
+msgstr "Casso đọc giao dịch tiền vào tài khoản ngân hàng và tự động xác nhận đơn hàng. Tạo API key trên Casso (Tích hợp → API key) rồi dán vào ô bên dưới."
+
+#: inc/class-casso-admin-page.php:171
+msgid "How to get an API key"
+msgstr "Hướng dẫn lấy API key"
+
+#: inc/class-casso-admin-page.php:176
+msgid "API key"
+msgstr "API key"
+
+#: inc/class-casso-admin-page.php:180
+msgid "Update accounts"
+msgstr "Cập nhật tài khoản"
+
+#: inc/class-casso-admin-page.php:181
+msgid "Disconnect Casso? Orders will no longer be confirmed automatically."
+msgstr "Huỷ liên kết Casso? Đơn hàng sẽ không còn được xác nhận tự động."
+
+#: inc/class-casso-admin-page.php:181
+msgid "Disconnect"
+msgstr "Huỷ liên kết"
+
+#: inc/class-casso-admin-page.php:183
+msgid "Connect"
+msgstr "Liên kết"
+
+#. translators: 1: tên doanh nghiệp trên Casso, 2: email
+#: inc/class-casso-admin-page.php:189
+#, php-format
+msgid "Connected to %1$s (%2$s)."
+msgstr "Đã liên kết với %1$s (%2$s)."
+
+#: inc/class-casso-admin-page.php:192
+msgid "Not connected."
+msgstr "Chưa liên kết."
+
+#: inc/class-casso-admin-page.php:198
+#: inc/class-casso-admin-page.php:204
+msgid "Bank accounts"
+msgstr "Tài khoản ngân hàng"
+
+#: inc/class-casso-admin-page.php:201
+msgid "No bank account yet. Link a bank account in Casso, then click \"Update accounts\"."
+msgstr "Chưa có tài khoản ngân hàng. Hãy liên kết tài khoản ngân hàng trên Casso rồi bấm \"Cập nhật tài khoản\"."
+
+#: inc/class-casso-admin-page.php:220
+msgid "Checked accounts are offered to customers at checkout, one payment method per bank."
+msgstr "Tài khoản được chọn sẽ hiện cho khách ở trang thanh toán, mỗi ngân hàng là một phương thức thanh toán."
+
+#: inc/class-casso-admin-page.php:234
+msgid "Payment confirmation"
+msgstr "Xác nhận thanh toán"
+
+#: inc/class-casso-admin-page.php:235
+msgid "Customers see a VietQR code, buttons to open their banking app and the transfer details. The order is confirmed as soon as Casso receives the transfer."
+msgstr "Khách hàng thấy mã VietQR, nút mở app ngân hàng và thông tin chuyển khoản. Đơn hàng được xác nhận ngay khi Casso nhận được tiền."
+
+#: inc/class-casso-admin-page.php:293
+msgid "Save Changes"
+msgstr "Lưu thay đổi"
+
+#. translators: 1: link đánh giá, 2: link diễn đàn hỗ trợ
+#: inc/class-casso-admin-page.php:300
+#, php-format
+msgid "Wanna get support or give feedback? Please <a href=\"%1$s\">rate Casso</a> or post questions <a href=\"%2$s\">in the forum</a>!"
+msgstr "Cần hỗ trợ hoặc góp ý? Hãy <a href=\"%1$s\">đánh giá Casso</a> hoặc đặt câu hỏi <a href=\"%2$s\">trên diễn đàn</a>!"
+
+#: inc/class-casso-api.php:22
+msgid "Casso API key is missing."
+msgstr "Chưa có API key của Casso."
+
+#: inc/class-wc-gateway-casso-blocks-support.php:64
+#: inc/class-wc-gateway-casso.php:116
+msgid "Automatic transaction checking by Casso Robot"
+msgstr "Tra soát giao dịch tự động bởi Casso Robot"
+
+#: inc/class-wc-gateway-casso-blocks-support.php:65
+msgid "Bank transfer via Casso"
+msgstr "Chuyển khoản ngân hàng qua Casso"
+
+#: inc/class-wc-gateway-casso.php:76
+msgid "Enable bank transfer"
+msgstr "Bật chuyển khoản ngân hàng"
+
+#: inc/class-wc-gateway-casso.php:80
+msgid "Title"
+msgstr "Tiêu đề"
+
+#: inc/class-wc-gateway-casso.php:82
+msgid "This controls the title which the user sees during checkout."
+msgstr "Tên phương thức thanh toán khách hàng thấy khi thanh toán."
+
+#: inc/class-wc-gateway-casso.php:87
+msgid "Description"
+msgstr "Mô tả"
+
+#: inc/class-wc-gateway-casso.php:89
+msgid "Payment method description that the customer will see on your checkout."
+msgstr "Mô tả phương thức thanh toán khách hàng thấy ở trang thanh toán."
+
+#: inc/class-wc-gateway-casso.php:95
+msgid "Instructions"
+msgstr "Hướng dẫn"
+
+#: inc/class-wc-gateway-casso.php:97
+msgid "Instructions that will be added to the thank you page and emails."
+msgstr "Hướng dẫn hiển thị ở trang cảm ơn và trong email."
+
+#: inc/class-wc-gateway-casso.php:144
+msgid "Awaiting bank transfer"
+msgstr "Chờ chuyển khoản"
+
+#: inc/class-wc-gateway-casso.php:263
+#: shared/templates/bank-details.php:66
+#: shared/templates/emails/bank-details.php:22
+#: shared/templates/plain/bank-details.php:23
+msgid "Account name"
+msgstr "Tên tài khoản"
+
+#. translators: %d: số ngân hàng và ví điện tử còn lại
+#: shared/class-payment-box.php:190
+#, php-format
+msgid "+%d other bank & e-wallet"
+msgid_plural "+%d other banks & e-wallets"
+msgstr[0] "+%d ngân hàng & ví khác"
+
+#: shared/templates/bank-details.php:32
+msgid "Payment received"
+msgstr "Đã nhận thanh toán"
+
+#. translators: %s: số tiền
+#: shared/templates/bank-details.php:36
+#, php-format
+msgid "We have received your transfer of %s. Thank you!"
+msgstr "Chúng tôi đã nhận được %s bạn chuyển khoản. Cảm ơn bạn!"
+
+#. translators: %s: tên trường, vd. Số tài khoản
+#: shared/templates/bank-details.php:50
+#, php-format
+msgid "Copy %s"
+msgstr "Sao chép %s"
+
+#: shared/templates/bank-details.php:51
+msgid "Copy"
+msgstr "Sao chép"
+
+#: shared/templates/bank-details.php:69
+#: shared/templates/emails/bank-details.php:25
+#: shared/templates/plain/bank-details.php:27
+msgid "Memo"
+msgstr "Nội dung"
+
+#: shared/templates/bank-details.php:73
+msgid "Copied"
+msgstr "Đã sao chép"
+
+#: shared/templates/bank-details.php:79
+msgid "Checking for your transfer…"
+msgstr "Đang kiểm tra giao dịch của bạn…"
+
+#: shared/templates/bank-details.php:80
+msgid "Your transfer has not arrived yet. It can take a few minutes, this page keeps checking."
+msgstr "Chưa thấy giao dịch của bạn. Có thể mất vài phút, trang vẫn đang tiếp tục kiểm tra."
+
+#: shared/templates/bank-details.php:81
+msgid "Still waiting for your transfer. Reload this page to check again."
+msgstr "Vẫn đang chờ bạn chuyển khoản. Tải lại trang để kiểm tra lại."
+
+#: shared/templates/bank-details.php:86
+#: shared/templates/emails/bank-details.php:31
+msgid "Pay by bank transfer"
+msgstr "Thanh toán bằng chuyển khoản"
+
+#: shared/templates/bank-details.php:88
+msgid "Amount to pay"
+msgstr "Số tiền cần thanh toán"
+
+#. translators: %s: nội dung chuyển khoản
+#: shared/templates/bank-details.php:111
+#: shared/templates/emails/bank-details.php:55
+#: shared/templates/plain/bank-details.php:21
+#, php-format
+msgid "Please transfer the correct content <b>%s</b> for we can confirm the payment"
+msgstr "Vui lòng chuyển đúng nội dung <b>%s</b> để chúng tôi có thể xác nhận thanh toán"
+
+#: shared/templates/bank-details.php:118
+msgid "Waiting for your transfer. This page updates automatically once the payment is received."
+msgstr "Đang chờ bạn chuyển khoản. Trang sẽ tự cập nhật khi nhận được tiền."
+
+#: shared/templates/bank-details.php:121
+msgid "I have transferred"
+msgstr "Tôi đã chuyển khoản"
+
+#: shared/templates/bank-details.php:142
+#: shared/templates/bank-details.php:184
+msgid "Auto-fill"
+msgstr "Tự động điền"
+
+#: shared/templates/bank-details.php:153
+msgid "Open your banking app to pay"
+msgstr "Mở app ngân hàng để thanh toán"
+
+#. translators: %d: số app ngân hàng còn lại
+#: shared/templates/bank-details.php:169
+#, php-format
+msgid "Show %d more app"
+msgid_plural "Show %d more apps"
+msgstr[0] "Xem thêm %d app"
+
+#: shared/templates/bank-details.php:185
+msgid "opens with the account, amount and memo filled in. Other apps: save the QR image, then scan it in the app."
+msgstr "mở app với số tài khoản, số tiền và nội dung đã điền sẵn. App khác: lưu ảnh QR rồi quét trong app."
+
+#: shared/templates/bank-details.php:187
+msgid "or scan the QR code"
+msgstr "hoặc quét mã QR"
+
+#: shared/templates/bank-details.php:193
+#: shared/templates/emails/bank-details.php:34
+msgid "VietQR QR Image"
+msgstr "Ảnh mã VietQR"
+
+#: shared/templates/bank-details.php:194
+#: shared/templates/emails/bank-details.php:32
+msgid "Scan with any banking app or e-wallet"
+msgstr "Quét bằng app ngân hàng hoặc ví điện tử bất kỳ"
+
+#: shared/templates/bank-details.php:197
+msgid "Save QR image"
+msgstr "Lưu ảnh QR"
+
+#: shared/templates/bank-details.php:199
+msgid "Touch and hold the QR code, then choose \"Save image\"."
+msgstr "Nhấn giữ vào mã QR rồi chọn \"Lưu ảnh\"."
+
+#: shared/templates/emails/bank-details.php:35
+msgid "Download QR Code"
+msgstr "Tải mã QR"
+
+#: shared/templates/plain/bank-details.php:18
+msgid "Our bank details"
+msgstr "Thông tin chuyển khoản"
+
+#. translators: %s: số đơn hàng
+#: wc-gateway-casso.php:119
+#, php-format
+msgid "Paid (%s)"
+msgid_plural "Paid (%s)"
+msgstr[0] "Đã thanh toán (%s)"
+
+#. translators: %s: số đơn hàng
+#: wc-gateway-casso.php:128
+#, php-format
+msgid "Underpaid (%s)"
+msgid_plural "Underpaid (%s)"
+msgstr[0] "Thanh toán thiếu (%s)"
+
+#: wc-gateway-casso.php:438
+msgid "Docs"
+msgstr "Tài liệu"
+
+#. translators: 1: số tiền, 2: nội dung chuyển khoản, 3: số tài khoản
+#: wc-gateway-casso.php:586
+#, php-format
+msgid "Casso announces received <b>%1$s</b> VND, content <B>%2$s</B> has been moved to <b>Account number %3$s</b>"
+msgstr "Casso thông báo nhận <b>%1$s</b> VND, nội dung <B>%2$s</B> chuyển vào <b>STK %3$s</b>"
+
+#: inc/class-casso-admin-page.php:68
+msgid "The Casso API key is invalid or has been revoked. Please create a new API key in Casso."
+msgstr "API key Casso không hợp lệ hoặc đã bị thu hồi. Vui lòng tạo API key mới trên Casso."
+
+#. Plugin Name of the plugin
+#: wc-gateway-casso.php
+msgid "Casso Flow – Tự động xác nhận thanh toán chuyển khoản ngân hàng"
+msgstr "Casso Flow – Tự động xác nhận thanh toán chuyển khoản ngân hàng"
