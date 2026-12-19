@@ -2,10 +2,10 @@
 Contributors: diepmagik, locbt, hungndcasso
 Tags: vietqr, woocommerce, payment gateway, cong thanh toan, deeplink
 Requires at least: 6.2
-Tested up to: 7.1
+Tested up to: 7.2
 Requires PHP: 7.4
-Stable tag: 4.2.2
-Version: 4.2.2
+Stable tag: 4.2.3
+Version: 4.2.3
 License: GPLv3
 License URI: https://www.gnu.org/licenses/gpl-3.0.html
 
@@ -156,6 +156,12 @@ Mã VietQR dùng đồng Việt Nam nên phương thức thanh toán chỉ hiể
 13. Email đơn hàng: mã QR và thông tin chuyển khoản
 
 == Changelog ==
+
+= 2026.12.19 - version 4.2.3 =
+ * Tăng cường bảo mật khi xử lý thông báo giao dịch: chỉ xác nhận đơn thanh toán qua Casso bằng VND, bỏ qua giao dịch đã xử lý
+ * Đơn thiếu tiền chỉ được đổi trạng thái khi còn chờ thanh toán; cài mới mặc định chuyển đơn thiếu tiền sang "Thanh toán thiếu" thay vì "Đang xử lý"
+ * Giới hạn số lần yêu cầu đồng bộ giao dịch từ trang thanh toán
+ * Kiểm tra tương thích WordPress 7.2 và WooCommerce 11.4
 
 = 2026.10.18 - version 4.2.2 =
  * Cập nhật danh sách người đóng góp

@@ -8,7 +8,7 @@
  * Author URI: https://casso.vn/
  * Text Domain: casso-tu-dong-xac-nhan-thanh-toan-chuyen-khoan-ngan-hang
  * Domain Path: /languages
- * Version: 4.2.2
+ * Version: 4.2.3
  * Requires at least: 6.2
  * Requires PHP: 7.4
  * Requires Plugins: woocommerce
@@ -19,7 +19,7 @@
 if (!defined('ABSPATH')) {
 	exit;
 }
-define('CASSO_VERSION', '4.2.2');
+define('CASSO_VERSION', '4.2.3');
 define('CASSO_DIR', plugin_dir_path(__FILE__));
 define('CASSO_URL', plugins_url('/', __FILE__));
 
@@ -44,7 +44,8 @@ class CassoPayment
 		'order_status' =>
 		array(
 			'order_status_after_paid'   => 'wc-completed',
-			'order_status_after_underpaid' => 'wc-processing',
+			// Không dùng "Đang xử lý": WooCommerce coi đơn đang xử lý là đã thanh toán (mở tải xuống, gửi email...)
+			'order_status_after_underpaid' => 'wc-underpaid',
 		),
 	);
 	// Thông tin doanh nghiệp trên Casso, cập nhật mỗi lần liên kết bằng API key.
@@ -295,7 +296,7 @@ class CassoPayment
 		$key = isset($_REQUEST['key']) ? sanitize_text_field(wp_unslash($_REQUEST['key'])) : '';
 		// phpcs:enable
 		$order = $order_id ? wc_get_order($order_id) : null;
-		if (!$order || '' === $key || !hash_equals($order->get_order_key(), $key) || 0 !== strpos($order->get_payment_method(), 'casso_up_')) {
+		if (!$order instanceof WC_Order || '' === $key || !hash_equals($order->get_order_key(), $key) || 0 !== strpos($order->get_payment_method(), 'casso_up_')) {
 			return null;
 		}
 		return $order;
@@ -317,9 +318,9 @@ class CassoPayment
 		if (!$order) {
 			wp_send_json_error(null, 403);
 		}
-		// Mỗi đơn chỉ yêu cầu đồng bộ một lần mỗi 20 giây
+		// Mỗi đơn chỉ yêu cầu đồng bộ một lần mỗi 20 giây, chỉ khi đơn còn chờ thanh toán
 		$lock = 'casso_check_' . $order->get_id();
-		if (get_transient($lock) || self::is_order_paid($order)) {
+		if (get_transient($lock) || self::is_order_paid($order) || !$order->has_status(array('pending', 'on-hold', 'underpaid'))) {
 			wp_send_json(array('queued' => false));
 		}
 		set_transient($lock, 1, 20);
@@ -327,6 +328,14 @@ class CassoPayment
 		$bank_id = substr($order->get_payment_method(), strlen('casso_up_'));
 		$queued = false;
 		foreach (self::accounts_for_bank($bank_id) as $account) {
+			// Mỗi tài khoản đồng bộ tối đa một lần mỗi 20 giây cho cả cửa hàng: đơn khách tạo ra không giới hạn,
+			// không để ai đó dùng API key của cửa hàng gọi Casso liên tục
+			$account_lock = 'casso_sync_' . md5((string) $account['account_number']);
+			if (get_transient($account_lock)) {
+				$queued = true;
+				continue;
+			}
+			set_transient($account_lock, 1, 20);
 			$queued = !is_wp_error(Casso_API::sync($settings['bank_transfer']['authorization_code'], $account['account_number'])) || $queued;
 		}
 		wp_send_json(array('queued' => $queued));
@@ -568,7 +577,18 @@ class CassoPayment
 			}
 			echo ("Start processing orders with transaction code " . esc_html($order_id) . "...\n");
 			$order = wc_get_order($order_id);
-			if (!$order) {
+			// Chỉ đơn thanh toán qua Casso, bằng VND, chưa hoàn tiền: không để khoản chuyển khoản của ai đó
+			// đánh dấu đã thanh toán đơn COD, đơn tiền tệ khác (so số tiền sai đơn vị) hay đơn đã hoàn tiền
+			if (!$order instanceof WC_Order || 0 !== strpos($order->get_payment_method(), 'casso_up_')
+				|| 'VND' !== $order->get_currency() || $order->has_status(array('refunded', 'checkout-draft'))) {
+				echo ("Order " . esc_html($order_id) . " is not awaiting a Casso payment\n");
+				continue;
+			}
+			// Casso gửi lại cùng giao dịch (thử lại, gửi lặp): không xử lý lần nữa
+			$transaction_id = is_scalar($transaction->id ?? null) ? (string) $transaction->id : '';
+			$processed_ids = array_filter((array) $order->get_meta('_casso_transaction_ids', true));
+			if ('' !== $transaction_id && in_array($transaction_id, $processed_ids, true)) {
+				echo ("Transaction " . esc_html($transaction_id) . " is already processed\n");
 				continue;
 			}
 			if (self::is_order_paid($order)) {
@@ -585,13 +605,19 @@ class CassoPayment
 			/* translators: 1: số tiền, 2: nội dung chuyển khoản, 3: số tài khoản */
 			$order_note = sprintf(__('Casso announces received <b>%1$s</b> VND, content <B>%2$s</B> has been moved to <b>Account number %3$s</b>', 'casso-tu-dong-xac-nhan-thanh-toan-chuyen-khoan-ngan-hang'), number_format($paid, 0), esc_html($des), esc_html((string) ($transaction->subAccId ?? '')));
 			$order->add_order_note($order_note);
+			if ('' !== $transaction_id) {
+				$processed_ids[] = $transaction_id;
+				$order->update_meta_data('_casso_transaction_ids', array_slice(array_values($processed_ids), -50));
+				$order->save();
+			}
 
 			$acceptable_difference = abs((int) $this->settings['bank_transfer']['acceptable_difference']);
 			if ($paid < $money  - $acceptable_difference) {
 				$order->add_order_note(__('The order is underpaid so it is not completed', 'casso-tu-dong-xac-nhan-thanh-toan-chuyen-khoan-ngan-hang'));
 				$status_after_underpaid = $this->settings['order_status']['order_status_after_underpaid'];
 
-				if ($status_after_underpaid && $status_after_underpaid != "wc-default") {
+				// Chỉ đổi trạng thái đơn còn chờ thanh toán (không kéo đơn đã huỷ, đã xử lý... sang trạng thái khác)
+				if ($status_after_underpaid && $status_after_underpaid != "wc-default" && $order->has_status(array('pending', 'on-hold', 'underpaid', 'failed'))) {
 					$order->update_status(substr($status_after_underpaid, 3));
 				}
 			} else {
